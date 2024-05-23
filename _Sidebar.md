@@ -10,3 +10,4 @@
 > * Design patterns
 > * Constraints
 * Technology requirements
+* [Wireframes](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Wireframes)
