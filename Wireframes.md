@@ -9,7 +9,8 @@
 ### customize profile page:
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/0be410e9-e98c-4470-bf0a-7d4d36c8adfd)
 ### Search Page
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/46eb09c0-2405-4f5a-aeb0-7014263dfd43)
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/335af4d2-536c-4ad8-8470-825f7aad8492)
 ### Profile Page
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/84b18164-a453-4fea-abfe-ba20a373407a)
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/ae8ce6c3-1764-4d3c-8078-9a01ac4e6941)
+
 
