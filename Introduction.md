@@ -4,7 +4,7 @@ Up until now, gamers never really had a platform for themselves. GameOnConnect s
 
 # Project Owner
 
-Owner: Shuaib Nuruddin 
-Company Name: EPI-USE Africa (Pty) Ltd. 
-Address:46 Ingersol Rd, Lynnwood Glen, Pretoria Project 
+Owner: Shuaib Nuruddin   
+Company Name: EPI-USE Africa (Pty) Ltd.   
+Address:46 Ingersol Rd, Lynnwood Glen, Pretoria Project   
 
