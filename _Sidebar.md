@@ -4,10 +4,6 @@
 * Functional requirements
 * Service contracts
 * [Class diagram](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Class-Diagram)
-* Architectural requirements
-> * Quality requirements
-> * Architectural patterns
-> * Design patterns
-> * Constraints
+* [Architectural requirements](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Architecture)
 * Technology requirements
 * [Wireframes](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Wireframes)
