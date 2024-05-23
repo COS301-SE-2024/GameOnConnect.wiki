@@ -7,7 +7,7 @@ Our Git repository is currently hosted on Github. We will use the integrated fea
 We will be using the Git Flow strategy in our development process. This entails the following:
 1. All code in `main` will be production ready.   
 2. New branches will be branched from the `Develop` branch.  
-3. New branches will be named `feat/...`, where "..." represents a descriptive name regarding the feature being added.      
+3. New branches will be named `feat/...`, where `...` represents a descriptive name regarding the feature being added.      
 4. Code in `Develop` will be reviewed and tested before merging periodically to `main`.  
 5. Hotfixes to fix small, critical issues will be committed directly to `Develop` or `main`.  
 
