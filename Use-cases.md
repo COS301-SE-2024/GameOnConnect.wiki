@@ -1,3 +1,8 @@
+  # Intended users:
+  The intended users of GameOnConnect are gamers who want to share their gaming experience with their friends and who want to connect with other gamers.
+
+# User stories: Gamers
+
   1. As a user, I want to log in with my email and password in order to get access to the app.
   2. As a user, I want to create a new account with a username, email and password so that I can start using GameOnConnect.
   3. As a user, I want to be able to add/change my first name, last name, birthday, bio, username and also profile visibility so that I can make my profile 
