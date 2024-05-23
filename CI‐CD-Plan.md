@@ -13,7 +13,9 @@ We will be using the Git Flow strategy in our development process. This entails 
 
 # Code Review Process
 
-Branch protections has been put in place to protect `main` and `Develop`. Pull requests for `Develop` need to have at least 1 approving review from another team member before being allowed to merge into `Develop`. Pull requests for `main` requires 2 approving reviews before being able to merge.   
+1. Branch protections has been put in place to protect `main` and `Develop`.   
+2. Pull requests for `Develop` need to have at least 1 approving review from another team member before being allowed to merge into `Develop`.   
+3. Pull requests for `main` requires 2 approving reviews before being able to merge.     
 
 # Deployment Plans
-We plan to deploy our app onto the Google Play Store. 
+1. We plan to deploy our app onto the Google Play Store. 
