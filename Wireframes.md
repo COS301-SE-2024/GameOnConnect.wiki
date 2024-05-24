@@ -12,5 +12,8 @@
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/335af4d2-536c-4ad8-8470-825f7aad8492)
 ### Profile Page
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/ae8ce6c3-1764-4d3c-8078-9a01ac4e6941)
+### Specific Game Page
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/131780205/c03bf530-d264-4cf5-8e3a-4f012ca28fc9)
+
 
 
