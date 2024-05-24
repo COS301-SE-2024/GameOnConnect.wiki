@@ -35,7 +35,7 @@
 
 **Quantification:**
 
- Scalability can be quantified by measuring the platform’s ability to handle concurrent users .Load testing can simulate peak usage scenarios to evaluate how the system performs under heavy traffic. Metrics such as response times, server resource utilization, and throughput help assess the platform’s scalability and identify potential bottlenecks.
+ Scalability can be quantified by measuring the platform’s ability to handle concurrent users. Load testing can simulate peak usage scenarios to evaluate how the system performs under heavy traffic. Metrics such as response times, server resource utilization, and throughput help assess the platform’s scalability and identify potential bottlenecks.
 
 ###  6.2.5 Compatibility:
  **Specification:**
