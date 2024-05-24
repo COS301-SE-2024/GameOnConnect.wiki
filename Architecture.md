@@ -22,7 +22,7 @@
 ###  6.2.3 Usability
  **Specification:**
 
- Usability directly impacts user satisfaction and adoption rates. A user-friendly interface and intuitive design makes it easier for users to navigate the platform, connect with friends and discover new gaming content. This insures we cater to both experienced and novice gamers.
+ Usability directly impacts user satisfaction and adoption rates. A user-friendly interface and intuitive design make it easier for users to navigate the platform, connect with friends and discover new gaming content. This insures we cater to both experienced and novice gamers.
 
 **Quantification:**
 
