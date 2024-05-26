@@ -56,5 +56,16 @@
 Interoperability can be quantified by assessing the success rate of API calls and integration tests. Metrics such as the number of successful API requests, error rates, and latency times provide insights into the platform’s interoperability with external services. Additionally, tracking user engagement with integrated features and content helps evaluate the effectiveness of interoperability efforts.
 
 ##  3 Architectural Pattern
-##  4 Architectural Constraints
+##  4  Constraints
+
+### Platform Constraint:
+* The system should be accessible via an Android app. 
+* The app should be responsive , ensuring compatibility and a uniform experience across different screen sizes and devices.
+
+### Performance Constraint:
+* The app should perform well, with short loading times and minimal lag.
+
+### Integration Constraint:
+* Integrating with external APIs (such as the RAWG Video Games Database API) introduces constraints related to data formats, endpoints, and rate limits.
+
 ##  5 Design Pattern
