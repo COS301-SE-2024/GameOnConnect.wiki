@@ -5,15 +5,16 @@
 ###  Login page:
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/74eaf146-d057-4fe3-b0fc-3c1df66e63ae)
 ###  Edit profile page:
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/ae48382c-17e4-460a-8370-ad55f995233a)
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/11394d5e-2e77-4df8-942b-d03adcf979a1)
 ### customize profile page:
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/0be410e9-e98c-4470-bf0a-7d4d36c8adfd)
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/743e51f8-9f06-4315-861c-e853c7f92228)
 ### Search Page
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/335af4d2-536c-4ad8-8470-825f7aad8492)
 ### Profile Page
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/ae8ce6c3-1764-4d3c-8078-9a01ac4e6941)
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/d454a1c9-3e07-410f-ab36-ae88ccccf890)
 ### Specific Game Page
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/131780205/c03bf530-d264-4cf5-8e3a-4f012ca28fc9)
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/57ccd041-0633-42b4-a2c5-a3ed87648642)
+
 
 
 
