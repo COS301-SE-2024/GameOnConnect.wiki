@@ -1,6 +1,6 @@
 # Use case diagrams:
 1.
-![High_level_usecase_v1 drawio](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/f8ee6c45-e5b7-499b-bede-368d4c30a79b)
+![highLevel_useCasev2png](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/ed988a4f-f514-4915-9507-a82be43bb52f)
 
 
 
@@ -28,8 +28,9 @@
 
 # Subsystems:
 1. 
-![edit_use_case](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/748bee90-26d1-46e9-8bfa-38e123796c40)
+![UseCase_customize](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/a903235d-12b2-4320-86bd-4deb2f3937a8)
 
 2. 
-![customize_useCase](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/a2430c59-8e9e-4eca-af2c-f771bad444ee)
 
+
+![UseCase_edit_v1 drawio](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/718dc49b-9219-41bc-b9ba-a561ff603eea)
