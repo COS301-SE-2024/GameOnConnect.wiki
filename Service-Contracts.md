@@ -3,3 +3,4 @@
 2. Signup - create new default profile
 3. Edit profile
 4. Customize profile
+5. View profile
