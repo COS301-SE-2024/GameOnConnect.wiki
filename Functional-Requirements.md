@@ -29,6 +29,7 @@
 # Subsystems:
 1. 
 ![edit_use_case](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/748bee90-26d1-46e9-8bfa-38e123796c40)
+
 2. 
 ![customize_useCase](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/a2430c59-8e9e-4eca-af2c-f771bad444ee)
 
