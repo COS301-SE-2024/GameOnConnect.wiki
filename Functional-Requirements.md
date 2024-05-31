@@ -21,7 +21,7 @@
     1. Change birthday
     2. Change first name
     3. Change last name
-    4.Change bio
+    4. Change bio
     5. Change profile visibility
     6. Change username
 5. Browse list of games 
