@@ -1,1 +1,1 @@
-![GameOnConnect](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/c29ec3d2-5065-4ca4-a248-34584205358f)
+![ClassDiagram](https://github.com/COS301-SE-2024/GameOnConnect/assets/131775579/8a3ccd48-6789-4c5d-8ffc-2a42f1df00cc)
