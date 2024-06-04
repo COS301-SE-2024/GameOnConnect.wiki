@@ -69,3 +69,16 @@ Interoperability can be quantified by assessing the success rate of API calls an
 * Integrating with external APIs (such as the RAWG Video Games Database API) introduces constraints related to data formats, endpoints, and rate limits.
 
 ##  5 Design Pattern
+
+### Singleton
+The Singleton pattern ensures that a class has only one instance and provides a global point of access to it. In GameOnConnect the Singleton pattern is used to ensure that only one instance of the Firebase authentication service exists throughout the application. This guarantees that the authentication state is consistent and accessible from anywhere in the app.
+
+### Factory
+The Factory pattern provides an interface for creating objects without specifying the exact class of the object that will be created. This is particularly useful for creating different types of events in a flexible and maintainable way.
+
+### Mediator
+The Mediator pattern defines an object that encapsulates how a set of objects interact. This pattern is useful for managing complex communications between group chats and events, ensuring a centralized control point for these interactions.
+
+### Command
+The Command pattern is used to encapsulate a request as an object, allowing for parameterization of clients with queues, requests, and operations. It supports undoable operations and helps in implementing a history of executed commands. This is useful for scheduling events, where each session can be treated as a command that can be executed, undone, and logged.
+
