@@ -9,3 +9,4 @@
 * [CI CD Plan](https://github.com/COS301-SE-2024/GameOnConnect/wiki/CI-CD-Plan)
 * [Wireframes](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Wireframes)
 * [Budget](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Budget)
+* [Coding Standards](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Coding-Standards)
