@@ -246,9 +246,12 @@ Use branching strategies for feature development, bug fixes, and releases.
 
 ## 11. Code Review
 Conduct regular code reviews.
+
 Provide constructive feedback and focus on the code, not the person.
 
 ## 12. References
 Effective Dart
+
 Flutter Documentation
+
 Firebase Documentation
