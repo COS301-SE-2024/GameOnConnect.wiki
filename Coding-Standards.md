@@ -1,51 +1,51 @@
 # Coding Standards Document
 ## Table of Contents
 
-1. [Introduction](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#1-introduction)
+1. Introduction
 
-2. [General Guidelines](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#2-general-guidelines)
+2. General Guidelines
 
-3. [Naming Conventions](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#3-naming-conventions)
+3. Naming Conventions
 
-> 3.1 [Variables](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##31-variables)
+> 3.1 Variables
 
-> 3.2 [Functions](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##32-functions)
+> 3.2 Functions
 
-> 3.3 [Classes](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##33-classes)
+> 3.3 Classes
 
-> 3.4 [Constants](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##34-constants)
+> 3.4 Constants
 
-4. [Code Structure](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#4-code-structure)
+4. Code Structure
 
-> 4.1 [Indentation](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##41-indentation)
+> 4.1 Indentation
 
-> 4.2 [Line Length](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##42-line-length)
+> 4.2 Line Length
 
-> 4.3 [Spacing](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##43-spacing)
+> 4.3 Spacing
 
-> 4.4 [Widget Structure](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##44-widget-structure)
+> 4.4 Widget Structure
 
-5. [Commenting and Documentation](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#5-commenting-and-documentation)
+5. Commenting and Documentation
 
-> 5.1 [Inline Comments](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##51-inline-comments)
+> 5.1 Inline Comments
 
-> 5.2 [Block Comments](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##52-block-comments)
+> 5.2 Block Comments
 
-> 5.3 [Documentation](https://github.com/COS301-SE-2024/GameOnConnect/wiki/##53-documentation)
+> 5.3 Documentation
 
-6. [State Management](https://github.com/COS301-SE-2024/GameOnConnect/wiki/###6-state-management)
+6. State Management
 
-7. [Error Handling](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#7-error-handling)
+7. Error Handling
 
-8. [Firebase Best Practices](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#8-firebase-best-practices)
+8. Firebase Best Practices
 
-9. [Testing](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#9-testing)
+9. Testing
 
-10. [Version Control](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#10-version-control)
+10. Version Control
 
-11. [Code Review](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#11-code-review)
+11. Code Review
 
-12. [References](https://github.com/COS301-SE-2024/GameOnConnect/wiki/#12-references)
+12. References
 
 ## 1. Introduction
 This document provides coding standards and guidelines to ensure code quality, maintainability, and consistency for projects using Flutter and Firebase. Adhering to these standards will help in understanding and maintaining the codebase.
