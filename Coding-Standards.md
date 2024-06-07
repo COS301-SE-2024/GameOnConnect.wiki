@@ -44,10 +44,10 @@ Use PascalCase for class names.
 Use UPPERCASE_WITH_UNDERSCORES for constant names.
 
     // Good
-    const int MAX_USERS = 100;
+    const int MaxUsers = 100;
 
     // Bad
-    const int maxUsers = 100;
+    const int maxusers = 100;
 
 ## 4. Code Structure
 ### 4.1 Indentation
