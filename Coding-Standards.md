@@ -41,7 +41,7 @@ Use PascalCase for class names.
     class userprofile { }
 
 ### 3.4 Constants
-Use UPPERCASE_WITH_UNDERSCORES for constant names.
+Use PascalCase for constant names.
 
     // Good
     const int MaxUsers = 100;
