@@ -1,5 +1,22 @@
 ### RAWG request
-> A GET request for all the games is sent to the RAWG API. This API responds with JSON data containing the information about the games.
+> <p> A GET request for all the games is sent to the RAWG API to get the game information needed for the game library. This API responds with JSON data containing the information about the games based on the request.<br>
+The possible input parameters, depending on what we want to show on the game library, for the request with their types are:
+* page: Integer
+* page_size: Integer
+* search: String
+* genres: String
+* tags: String
+* metacritic: String
+* ordering: String
+<br>
+
+The output parameters and their types which are returned by the RAWG API are:
+* id: String
+* name: String
+* released: Date
+* background_image: String
+</p>
+
 ### Signup 
 
 > <p> Signup function calls the firebase authentication function to create a new user. <br>
