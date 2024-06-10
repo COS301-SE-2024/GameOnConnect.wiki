@@ -101,6 +101,46 @@ Use const constructors where possible to optimize performance.
       return Scaffold(body: Center(child: Text("Hello, World!")));
     }
 
+### 4.5 File Structure
+    .dart_tool/
+    .github/
+    android/
+    assets/
+    build/
+    ios/
+    lib/
+    ├── pages/
+    |   ├── customize_page.dart
+    |   ├── customize_profile_page.dart
+    |   ├── game_library_page.dart
+    │   ├── home_page.dart
+    │   ├── login_page.dart
+    │   ├── profile_page.dart
+    |   └── sign_up.dart
+    ├── services/
+    │   └── auth_service.dart
+    ├── theme/
+    │   ├── theme_provider.dart
+    │   └── themes.dart
+    ├── main.dart
+    └── firebase_options.dart
+    linux/
+    macos/
+    test/
+    web/
+    windows/
+    .env
+    .flutter-pluggins
+    .flutter-pluggins-dependencies
+    .gitignore
+    .metadata
+    analysis_options.yaml
+    firebase.json
+    pubspec.lock
+    pubspec.yaml
+    README.md
+
+
 ## 5. Commenting and Documentation
 ### 5.1 Inline Comments
 Use inline comments sparingly and only for complex or non-obvious code.
