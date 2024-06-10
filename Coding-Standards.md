@@ -49,6 +49,10 @@ Use PascalCase for constant names.
     // Bad
     const int maxusers = 100;
 
+### 3.5 Linter Details
+We use flutter analyze to lint our code.
+We can configure the analysis options in the analysis_options.yaml file to enforce specific rules and guidelines.
+
 ## 4. Code Structure
 ### 4.1 Indentation
 Use 2 spaces per indentation level.
