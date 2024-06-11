@@ -21,7 +21,7 @@
   15. As a user, I want to be able to sort the list of games in the game library so that I can see more games based on a specific criteria like genre.
   16. As a user, I want to be able to filter the list of games in the game library so that only relevant games are shown to me.
   17. As a user, I would like to have a help centre so that I can use GameOnConnect to its full potential without having to send emails.
-  18. As a user, I want to see the friends of my own friends, so that I can also connect with them.
-  19. As a user, I want to be able to navigate to the retailer selling a specific game easily, so that I can see the price and buy the game simply by clicking on a link.
+  18. As a user, I want to see the friends of my own friends' profiles, so that I can also connect with them.
+  19. As a user, I want to be able to navigate and only view the the retailer page for any game.
 
  
