@@ -1,6 +1,6 @@
 * [Home](https://github.com/COS301-SE-2024/GameOnConnect/wiki)
 * [Introduction](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Introduction)
-* [User stories](https://github.com/COS301-SE-2024/GameOnConnect/wiki/User-stories)
+* [User stories](https://github.com/COS301-SE-2024/GameOnConnect/wiki/User-stories-version-2)
 * [Functional requirements](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Functional-Requirements)
 * [Service contracts](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Service-Contracts)
 * [Class diagram](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Class-Diagram)
