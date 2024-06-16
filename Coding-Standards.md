@@ -109,6 +109,8 @@ Use const constructors where possible to optimize performance.
     build/
     ios/
     lib/
+    ├── components/
+    ├── models/
     ├── pages/
     |   ├── customize_page.dart
     |   ├── customize_profile_page.dart
