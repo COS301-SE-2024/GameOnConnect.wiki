@@ -1,7 +1,9 @@
 Welcome to the USER MANUAL for GameOnConnect: 
 
-Here are some links to get you started
+# GameOnConnect User Manual
 
-# Sign Up
+1. [Sign Up](#Sign-Up)
 
-# Login
+## Sign Up
+
+## Login
