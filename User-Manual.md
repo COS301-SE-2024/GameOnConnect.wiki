@@ -27,9 +27,9 @@ Welcome to the USER MANUAL for GameOnConnect:
 1. Tap on 'Login' to be directed to the login page.
 
 ## Login
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/39132e5d-fd91-4cca-9aba-ca8965aabd2e)
 
 ### Manual Login
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/39132e5d-fd91-4cca-9aba-ca8965aabd2e)
 1. Enter the email address you used when creating your GameOnConnect account.
 2. Enter the password you created when creating your GameOnConnect account.
 3. Tap on the 'Login' button. If your password and email matches the registered account, you will be directed to the home page.
@@ -44,9 +44,14 @@ Welcome to the USER MANUAL for GameOnConnect:
 1. Tap on 'Sign Up' to be directed to the sign up page.
 
 ## HomePage
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/bb3ad9ed-3844-471d-9bba-bfbbcb9e61dd)
 
 ## Searching
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/30647392-f65b-4923-9614-05120aefaf79)
+
 1. Tap on the 'magnifying glass'-icon in the navigation bar to be directed to the search page.
 
 ## Profile
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/cb34c096-e0ff-4b42-b7ff-c5a1032ab565)
+
 1. Tap on the 'person'-icon in the navigation bar to be directed to the profile page.
