@@ -8,4 +8,5 @@
 * [Technology Requirements](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Technology-Requirements)
 * [Coding Standards](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Coding-Standards)
 * [User Manual](https://github.com/COS301-SE-2024/GameOnConnect/wiki/User-Manual)
+* [Contribution List](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Contribution-to-Documentation)
 * [Appendix](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Appendix)
