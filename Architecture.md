@@ -82,8 +82,8 @@ Interoperability enables seamless integration with external APIs and services, e
 Scalability of the system ensures that the platform can accommodate a growing user base and increasing demands without sacrificing performance or user experience. As the popularity of GameOnConnect grows, the system must scale seamlessly to support additional users and gaming sessions. This involves designing a scalable architecture, efficient database management, and optimizing server resources.
 
  **Quantification:**
-* Support up to 5000 concurrent users without performance degradation.
-* Handle up to 3000 simultaneous gaming sessions.
+* Support up to 1000 concurrent users without performance degradation.
+* Handle up to 500 simultaneous gaming sessions.
 * Maintain database query times under 500ms for 98% of queries.
 
  **Strategies:**
