@@ -69,7 +69,7 @@ Interoperability enables seamless integration with external APIs and services, e
 
  **Quantification:**
 * API integration success rate should be 99.5%.
-* Response time for API calls should be under 1 second.
+* Response time for API calls should be under 2 second.
 * Error rate for API interactions should be below 1%.
 
  **Strategies:**
