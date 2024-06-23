@@ -24,8 +24,9 @@ In summary, the decomposition strategy provides flexibility, scalability, and ma
 Performance of the system is critical for providing a smooth experience. Users expect minimal loading times and minimal lag to ensure that they can quickly access their profiles, find friends, and jump into gaming sessions without delay. For a social gaming platform like GameOnConnect, where real-time interactions are essential, optimized performance enhances user engagement and satisfaction.
 
  **Quantification:**
-   * Loading times for main screens (profile, friend list, game library) should be under 2 seconds.
-   * Real-time chat messages should have a latency of less than 200ms.
+   * Loading times for main screens should be minimized.
+* Real-time chat messages should have minimal latency.
+* The app should maintain a smooth and responsive user interface.
 
 **Strategies:**
   * Utilize efficient data retrieval and caching mechanisms with Firebase reducing the time it takes to load screens.
@@ -39,7 +40,7 @@ Performance of the system is critical for providing a smooth experience. Users e
 Compatibility ensures that the Android app can reach a wide audience and provide a consistent experience across different devices and screen sizes. Compatibility issues can lead to user frustration and hinder adoption rates.
 
  **Quantification:**
-* The app should be fully functional on 90% of devices running Android 5.0 (Lollipop) and above. This Ensures the app works on a wide range of devices, covering most of the user base.
+* The app should be functional on a wide range of devices.
 * Ensure UI consistency across devices with different screen sizes and resolutions.
 
  **Strategies:**
@@ -52,8 +53,8 @@ Compatibility ensures that the Android app can reach a wide audience and provide
 Usability directly impacts user satisfaction and adoption rates. A user-friendly interface and intuitive design make it easier for users to navigate the platform, connect with friends, and discover new gaming content. This ensures we cater to both experienced and novice gamers.
 
  **Quantification:**
-* Achieve a System Usability Scale (SUS) score of at least 75.
-* Users should be able to find games and friends within 2 minutes of searching.
+* Achieve a high usability score from user feedback and usability tests.
+* Users should be able to find games and friends in a reasonable time frame.
 
  **Strategies:**
 * Conduct usability  testing sessions , use satisfaction surveys and gather feedback to refine the interface.
@@ -68,9 +69,9 @@ Usability directly impacts user satisfaction and adoption rates. A user-friendly
 Interoperability enables seamless integration with external APIs and services, expanding the platform’s functionality and content offerings. Integration with APIs like the RAWG Video Games Database API enhances the gaming experience for users by providing access to a diverse range of games. Adherence to API documentation and robust error handling ensures reliable communication with external services, enriching the user experience and driving engagement.
 
  **Quantification:**
-* API integration success rate should be 99.5%.
-* Response time for API calls should be under 2 second.
-* Error rate for API interactions should be below 1%.
+*Ensure a high success rate for API integrations.
+* Maintain quick response times for API calls.
+* Keep the error rate for API interactions low.
 
  **Strategies:**
 * Follow best practices for API integration.
@@ -82,9 +83,9 @@ Interoperability enables seamless integration with external APIs and services, e
 Scalability of the system ensures that the platform can accommodate a growing user base and increasing demands without sacrificing performance or user experience. As the popularity of GameOnConnect grows, the system must scale seamlessly to support additional users and gaming sessions. This involves designing a scalable architecture, efficient database management, and optimizing server resources.
 
  **Quantification:**
-* Support up to 1000 concurrent users without performance degradation.
-* Handle up to 500 simultaneous gaming sessions.
-* Maintain database query times under 500ms for 98% of queries.
+* Ensure the system can handle a growing number of concurrent users.
+* Support a reasonable number of simultaneous gaming sessions.
+* Maintain efficient database query times under typical load conditions.
 
  **Strategies:**
 * Leverage Firebase’s auto-scaling features for backend services which automatically adjust resources based on user demand, ensuring the system can handle growth.
