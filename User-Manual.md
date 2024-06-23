@@ -4,11 +4,12 @@ Welcome to the USER MANUAL for GameOnConnect:
 
 1. [Sign Up](#sign-up)
 2. [Login](#login)
-3. [Homepage](#homepage)
-4. [Searching](#searching)
-5. [Profile](#profile) 
-6. [Settings](#settings)
-7. [Getting Started](#getting-started)
+3. [Logout](#settings)
+4. [Homepage](#homepage)
+5. [Searching](#searching)
+6. [Profile](#profile) 
+7. [Settings](#settings)
+8. [Getting Started](#getting-started)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
