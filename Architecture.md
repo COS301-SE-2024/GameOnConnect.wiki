@@ -2,7 +2,7 @@
  ## 1 Non-functional Requirements
 ## 2. Architecture Design Strategy
 For our social gaming platform, “GameOnConnect,” We chose the decomposition strategy. This approach involves breaking down the system into smaller, manageable subsystems and components. Here’s why it aligns well with GameOnConnect:
-    1. Modularity and Maintainability:
+    ### 1. Modularity and Maintainability:
         * By dividing  the platform into subsystems like user profiles, friend connections, and game features, we achieve modularity.
         * Each component can be developed, tested, and maintained independently, making our codebase more manageable.
 
