@@ -3,74 +3,94 @@
 ## 2. Architecture Design Strategy
 For our social gaming platform, “GameOnConnect,” We chose the decomposition strategy. This approach involves breaking down the system into smaller, manageable subsystems and components. Here’s why it aligns well with GameOnConnect:
 
-    ### 1. Modularity and Maintainability:
-        * By dividing  the platform into subsystems like user profiles, friend connections, and game features, we achieve modularity.
-        * Each component can be developed, tested, and maintained independently, making our codebase more manageable.
+ 1. Modularity and Maintainability:
+     * By dividing  the platform into subsystems like user profiles, friend connections, and game features, we achieve modularity.
+     * Each component can be developed, tested, and maintained independently, making our codebase more manageable.
 
-> 1.	Modularity and Maintainability:
-> > * By dividing  the platform into subsystems like user profiles, friend connections, and game features, we achieve modularity.
-> > * Each component can be developed, tested, and maintained independently, making our codebase more manageable.
-> 2.	Parallel Development:
-> > * Different team members can work concurrently on different subsystems.
-> > * This speeds up development and allows us to deliver features faster.
-> 3.	Reuse and Scalability:
-> > * Components can be reused across multiple parts within our platform.
-> > * As “GameOnConnect” grows, we can scale individual subsystems without affecting the entire system.
+ 2. Parallel Development:
+     * Different team members can work concurrently on different subsystems.
+     * This speeds up development and allows us to deliver features faster.
 
- ## 2 Quality requirements
- ### 2.1 Performance
+ 3. Reuse and Scalability:
+    * Components can be reused across multiple parts within our platform.
+    * As “GameOnConnect” grows, we can scale individual subsystems without affecting the entire system.
+
+In summary, the decomposition strategy provides flexibility, scalability, and maintainability which are essential qualities for a dynamic platform like GameOnConnect.
+
+ ## 3 Quality requirements
+ ### 3.1 Performance
  **Specification:**
 
- Performance of the system is critical for providing a smooth experience. Users expect minimal loading times and minimal lag to ensure that they can quickly access their profiles, find friends, and jump into gaming sessions without delay. For a social gaming platform like GameOnConnect, where real time interactions are essential, optimized performance enhances user engagement and satisfaction.
+Performance of the system is critical for providing a smooth experience. Users expect minimal loading times and minimal lag to ensure that they can quickly access their profiles, find friends, and jump into gaming sessions without delay. For a social gaming platform like GameOnConnect, where real-time interactions are essential, optimized performance enhances user engagement and satisfaction.
 
  **Quantification:**
+   * Loading times for main screens (profile, friend list, game library) should be under 2 seconds.
+   * Real-time chat messages should have a latency of less than 200ms.
+   * The app should maintain a frame rate of at least 30 FPS(frames per second) on all supported devices.
 
- Performance can be quantified by measuring the average response time for key user interactions, such as profile creation, friend connections, and game searches. Additionally, the system’s throughput and resource utilization should be assessed to ensure optimal performance. The maximum processing time for operations like loading user profiles and initiating real-time chat sessions can serve as specific metrics for performance evaluation.
+**Strategies:**
+  * Utilize efficient data retrieval and caching mechanisms with Firebase reducing the time it takes to load screens.
+  * Implement asynchronous data loading using Flutter’s FutureBuilder and StreamBuilder. These Flutter tools allow the app to load data in the background without freezing the user interface, improving responsiveness.
+  * Optimize the use of Flutter widgets ensuring the app runs efficiently without unnecessary resource consumption, maintaining a high frame rate.
+  * Use performance monitoring tools like Firebase Performance Monitoring to identify and address bottlenecks
 
- ### 2.2 Reliability
+
+ ### 3.2 Compatibility
  **Specification:**
-
- Reliability of the system ensures that users can trust the platform for their gaming needs. Stable server connections guarantee uninterrupted access to profiles, friend lists, and messaging features. Reliable message delivery in real-time chat is essential for coordinating gaming sessions, while accurate scheduling ensures that users can plan their gaming activities with confidence. Consistent performance builds trust and loyalty among users, encouraging continued usage of the platform.
+Compatibility ensures that the Android app can reach a wide audience and provide a consistent experience across different devices and screen sizes. Compatibility issues can lead to user frustration and hinder adoption rates.
 
  **Quantification:**
+* The app should be fully functional on 90% of devices running Android 5.0 (Lollipop) and above. This Ensures the app works on a wide range of devices, covering most of the user base.
+* Ensure UI consistency across devices with different screen sizes and resolutions.
 
- Reliability can be quantified by measuring the mean time between system failures (MTBF) and the mean time to recovery (MTTR). Additionally, tracking the number of critical failures per month, such as server crashes or data corruption incidents, provides insight into the platform’s reliability. Ensuring a high MTBF and a low MTTR demonstrates the platform’s ability to prevent and recover from failures efficiently.
+ **Strategies:**
+* Test the app on a range of Android devices using Firebase Test Lab.
+* Use responsive design principles and Flutter’s layout capabilities to adapt to different screen sizes.
 
-###  2.3 Usability
+
+### 3.3 Usability
  **Specification:**
+Usability directly impacts user satisfaction and adoption rates. A user-friendly interface and intuitive design make it easier for users to navigate the platform, connect with friends, and discover new gaming content. This ensures we cater to both experienced and novice gamers.
 
- Usability directly impacts user satisfaction and adoption rates. A user-friendly interface and intuitive design make it easier for users to navigate the platform, connect with friends and discover new gaming content. This insures we cater to both experienced and novice gamers.
+ **Quantification:**
+* Achieve a System Usability Scale (SUS) score of at least 75.
+* Users should be able to find games and friends within 2 minutes of searching.
 
-**Quantification:**
+ **Strategies:**
+* Conduct usability  testing sessions , use satisfaction surveys and gather feedback to refine the interface.
+* Pay attention to Metrics such as the average time taken to complete common tasks, the number of clicks required to access features, and the frequency of user errors.
+* Use Flutter’s Material Design components for a consistent and intuitive user experience.
+* Provide onboarding tutorials and help sections within the app.
+* Implement filtering and sorting for easier searching.
 
- Usability can be quantified through user satisfaction surveys and usability testing. Metrics such as the average time taken to complete common tasks, the number of clicks required to access features, and the frequency of user errors provide valuable insights into the platform’s usability. Additionally, tracking user retention rates and engagement metrics helps assess the long-term usability of GameOnConnect.
 
-###  2.4 Scalability:
+### 3.4 Interoperability
  **Specification:**
+Interoperability enables seamless integration with external APIs and services, expanding the platform’s functionality and content offerings. Integration with APIs like the RAWG Video Games Database API enhances the gaming experience for users by providing access to a diverse range of games. Adherence to API documentation and robust error handling ensures reliable communication with external services, enriching the user experience and driving engagement.
 
- Scalability of the system ensures that the platform can accommodate a growing user base and increasing demands without sacrificing performance or user experience. As the popularity of GameOnConnect grows, the system must scale seamlessly to support additional users and gaming sessions. This involves designing a scalable architecture, efficient database management, and optimizing server resources.
+ **Quantification:**
+* API integration success rate should be 99.5%.
+* Response time for API calls should be under 1 second.
+* Error rate for API interactions should be below 1%.
 
-**Quantification:**
+ **Strategies:**
+* Follow best practices for API integration, including proper authentication and rate limiting.
+* Implement robust error handling and retry mechanisms for API calls to preventing system crashes.
 
- Scalability can be quantified by measuring the platform’s ability to handle concurrent users. Load testing can simulate peak usage scenarios to evaluate how the system performs under heavy traffic. Metrics such as response times, server resource utilization, and throughput help assess the platform’s scalability and identify potential bottlenecks.
 
-###  2.5 Compatibility:
+### 3.5 Scalability
  **Specification:**
+Scalability of the system ensures that the platform can accommodate a growing user base and increasing demands without sacrificing performance or user experience. As the popularity of GameOnConnect grows, the system must scale seamlessly to support additional users and gaming sessions. This involves designing a scalable architecture, efficient database management, and optimizing server resources.
 
- Compatibility ensures that the Android app can reach a wide audience and provide a consistent experience across different devices and screen sizes. Compatibility issues can lead to user frustration and hinder adoption rates.
+ **Quantification:**
+* Support up to 5000 concurrent users without performance degradation.
+* Handle up to 3000 simultaneous gaming sessions.
+* Maintain database query times under 500ms for 98% of queries.
 
-**Quantification:**
+ **Strategies:**
+* Leverage Firebase’s auto-scaling features for backend services which automatically adjust resources based on user demand, ensuring the system can handle growth.
+* Use Firestore for efficient real-time data synchronization and queries.
 
- Compatibility can be quantified by testing the app on various Android devices with different screen resolutions and hardware specifications. Metrics such as app launch times, UI responsiveness, and compatibility rates across devices provide insights into the app’s compatibility. Additionally, tracking user feedback and reviews related to compatibility issues helps identify areas for improvement.
-
-###  2.6 Interoperability:
-**Specification:**
-
- Interoperability enables seamless integration with external APIs and services, expanding the platform’s functionality and content offerings. Integration with APIs like the RAWG Video Games Database API enhances the gaming experience for users by providing access to a diverse range of games. Adherence to API documentation and robust error handling ensures reliable communication with external services, enriching the user experience and driving engagement.
-
-**Quantification:**
-
-Interoperability can be quantified by assessing the success rate of API calls and integration tests. Metrics such as the number of successful API requests, error rates, and latency times provide insights into the platform’s interoperability with external services. Additionally, tracking user engagement with integrated features and content helps evaluate the effectiveness of interoperability efforts.
 
 ##  3 Architectural Pattern
 ##  4  Constraints
