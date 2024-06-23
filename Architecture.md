@@ -26,7 +26,6 @@ Performance of the system is critical for providing a smooth experience. Users e
  **Quantification:**
    * Loading times for main screens (profile, friend list, game library) should be under 2 seconds.
    * Real-time chat messages should have a latency of less than 200ms.
-   * The app should maintain a frame rate of at least 30 FPS(frames per second) on all supported devices.
 
 **Strategies:**
   * Utilize efficient data retrieval and caching mechanisms with Firebase reducing the time it takes to load screens.
