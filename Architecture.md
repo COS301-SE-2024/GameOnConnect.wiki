@@ -113,6 +113,8 @@ The MVC pattern separates the application into three interconnected components: 
 * **Maintainability**: Easier to manage and update the application, particularly the user interface.
 * **Scalability**: Supports incremental development and integration of new features.
 
+MVC is used in the Flutter app to manage state and UI components, ensuring a responsive and intuitive user experience.
+
 ### Client-Server 
 The Client-Server pattern divides the application into two main components: the client, which interacts with the user, and the server, which provides backend services. This architecture is fundamental for web and mobile applications, facilitating separation between frontend and backend functionalities. It additionally addresses the Scalability and Compatibility quality requirements.
 
