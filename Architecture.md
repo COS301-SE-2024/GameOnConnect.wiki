@@ -73,7 +73,7 @@ Interoperability enables seamless integration with external APIs and services, e
 * Error rate for API interactions should be below 1%.
 
  **Strategies:**
-* Follow best practices for API integration, including proper authentication and rate limiting.
+* Follow best practices for API integration.
 * Implement robust error handling and retry mechanisms for API calls to preventing system crashes.
 
 
