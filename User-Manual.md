@@ -47,9 +47,11 @@ Welcome to the USER MANUAL for GameOnConnect:
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/bb3ad9ed-3844-471d-9bba-bfbbcb9e61dd)
 
 ## Searching
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/30647392-f65b-4923-9614-05120aefaf79)
+![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/984a947d-0fad-4e96-bdfb-b657685e5386)
 
 1. Tap on the 'magnifying glass'-icon in the navigation bar to be directed to the search page.
+2. 
+3. 
 
 ## Profile
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/cb34c096-e0ff-4b42-b7ff-c5a1032ab565)
