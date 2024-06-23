@@ -7,7 +7,11 @@ For our social gaming platform, “GameOnConnect,” We chose the decomposition 
 > > * By dividing  the platform into subsystems like user profiles, friend connections, and game features, we achieve modularity.
 > > * Each component can be developed, tested, and maintained independently, making our codebase more manageable.
 > 2.	Parallel Development:
+> > * Different team members can work concurrently on different subsystems.
+> > * This speeds up development and allows us to deliver features faster.
 > 3.	Reuse and Scalability:
+> > * Components can be reused across multiple parts within our platform.
+> > * As “GameOnConnect” grows, we can scale individual subsystems without affecting the entire system.
 
  ## 2 Quality requirements
  ### 2.1 Performance
