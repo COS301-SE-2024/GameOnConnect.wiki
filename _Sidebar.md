@@ -4,7 +4,7 @@
 * [Functional requirements](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Functional-Requirements)
 * [Service contracts](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Service-Contracts)
 * [Class diagram](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Class-Diagram)
-* [Architectural requirements](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Architecture)
+* [Architecture](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Architecture)
 * [Technology Requirements](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Technology-Requirements)
 * [Coding Standards](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Coding-Standards)
 * [User Manual](https://github.com/COS301-SE-2024/GameOnConnect/wiki/User-Manual)
