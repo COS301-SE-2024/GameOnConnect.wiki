@@ -8,7 +8,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 4. [Searching](#searching)
 5. [Profile](#profile) 
 6. [Settings](#settings)
-7. [Getting Started](#gettingstarted)
+7. [Getting Started](#getting-started)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
@@ -64,7 +64,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 ## Settings
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/5d3582ed-ca15-4485-8b82-507b903ffa48)
 
-1. Tap on 'Edit Profile' to edit your profile. See (#profile) to get to settings.
+1. Tap on 'Edit Profile' to edit your profile. See [Profile] to get to settings.
 2. Tap on 'Customize Profile' to customize your profile.
 3. Tap on 'Help Centre' to visit the help centre. 
 4. Tap on 'Logout' to be logged out of GameOnConnect.
@@ -72,5 +72,5 @@ Welcome to the USER MANUAL for GameOnConnect:
 ## Getting Started
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/0f8cb455-a26e-4372-8b41-909cf7912141)
 
-1. Tap on the 'down arrows' to view helping information. See (#settings) to get to the help centre.
+1. Tap on the 'down arrows' to view helping information. See [settings] to get to the help centre.
 
