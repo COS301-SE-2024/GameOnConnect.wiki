@@ -69,7 +69,7 @@ Usability directly impacts user satisfaction and adoption rates. A user-friendly
 Interoperability enables seamless integration with external APIs and services, expanding the platform’s functionality and content offerings. Integration with APIs like the RAWG Video Games Database API enhances the gaming experience for users by providing access to a diverse range of games. Adherence to API documentation and robust error handling ensures reliable communication with external services, enriching the user experience and driving engagement.
 
  **Quantification:**
-*Ensure a high success rate for API integrations.
+* Ensure a high success rate for API integrations.
 * Maintain quick response times for API calls.
 * Keep the error rate for API interactions low.
 
