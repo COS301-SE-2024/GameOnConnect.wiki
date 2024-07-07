@@ -92,19 +92,8 @@ Scalability of the system ensures that the platform can accommodate a growing us
 * Use Firestore for efficient real-time data synchronization and queries.
 
 
-##  4 Architectural Pattern
-To meet the quality requirements and ensure a robust, scalable, and maintainable system, we have chosen the following architectural patterns: Model-View-Controller (MVC), Client-Server, Layered, and Service-Oriented Architecture (SOA). This document details each pattern, the rationale for its selection, and its alignment with the GameOnConnect requirements.
-
-### Layered Architecture 
-The Layered pattern organizes the system into layers, each with a specific responsibility. Common layers include the presentation layer, business logic layer, and data access layer. This structure enhances modularity and separation of concerns and addresses the Performance and scalability quality requirements.
-
-* **Performance**: Each layer can be optimized independently, improving overall system performance.
-* **Scalability**: Layers can be scaled individually, allowing for better resource management.
-* **Modularity**: Clear separation of functionalities across different layers.
-* **Maintainability**: Easier to debug, test, and update individual layers.
-* **Reusability**: Layers can be reused across different parts of the application.
-
-In GameOnConnect, the layered architecture is applied to both the client and server components. The Flutter application has a layered structure with a presentation layer (UI), a business logic layer, and a data access layer. Similarly, Firebase services are organized to handle authentication, data storage, and real-time communication in distinct layers.
+##  4 Architectural Patterns
+To meet the quality requirements and ensure a robust, scalable, and maintainable system, we have chosen the following architectural patterns: Model-View-Controller (MVC) and Service-Oriented Architecture (SOA). This document details each pattern, the rationale for its selection, and its alignment with the GameOnConnect requirements.
 
 ### Model-View-Controller (MVC) 
 The MVC pattern separates the application into three interconnected components: the Model , the View , and the Controller . This separation of concerns enhances modularity, making the application easier to develop, maintain, and test.
@@ -114,17 +103,6 @@ The MVC pattern separates the application into three interconnected components: 
 * **Scalability**: Supports incremental development and integration of new features.
 
 MVC is used in the Flutter app to manage state and UI components, ensuring a responsive and intuitive user experience.
-
-### Client-Server 
-The Client-Server pattern divides the application into two main components: the client, which interacts with the user, and the server, which provides backend services. This architecture is fundamental for web and mobile applications, facilitating separation between frontend and backend functionalities. It additionally addresses the Scalability and Compatibility quality requirements.
-
-* **Scalability**: Allows horizontal scaling by adding more server instances to handle increased load.
-* **Compatibility**: Ensures that the application can run on various client devices while maintaining consistent communication with the backend.
-* **Decoupling**: Clear separation between client-side and server-side responsibilities.
-* **Maintainability**: Easier to manage and update each component independently.
-* **Flexibility**: Supports various types of client devices and platforms.
-
-GameOnConnect uses Flutter for the client-side application, which communicates with Firebase as the server. Firebase handles data storage, authentication, and real-time updates, while the client-side focuses on providing a responsive and interactive user interface.
 
 ### Service-Oriented Architecture (SOA)
 SOA involves creating services that can be reused and combined to build the application's functionality. These services communicate over a network using standardized protocols, enabling interoperability with external systems.
@@ -137,7 +115,10 @@ SOA involves creating services that can be reused and combined to build the appl
 
 These architectural patterns collectively ensure that GameOnConnect is user-friendly, performant, compatible, scalable, and capable of integrating with external services seamlessly.
 
-##  5  Constraints
+## 5 Architecture diagram 
+![SOA drawio (2)](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/3036eef6-fd94-4bac-b2d0-828277d246d1)
+
+##  6  Constraints
 
 ### Platform Constraint:
 * The system should be accessible via an Android app. 
@@ -149,7 +130,7 @@ These architectural patterns collectively ensure that GameOnConnect is user-frie
 ### Integration Constraint:
 * Integrating with external APIs (such as the RAWG Video Games Database API) introduces constraints related to data formats, endpoints, and rate limits.
 
-##  6 Design Pattern
+##  7 Design Pattern
 
 ### Singleton
 The Singleton pattern ensures that a class has only one instance and provides a global point of access to it. In GameOnConnect the Singleton pattern is used to ensure that only one instance of the Firebase authentication service exists throughout the application. This guarantees that the authentication state is consistent and accessible from anywhere in the app.
