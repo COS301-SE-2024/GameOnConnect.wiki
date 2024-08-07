@@ -47,10 +47,11 @@ Welcome to the USER MANUAL for GameOnConnect:
 1. Tap on 'Sign Up' to be directed to the sign up page.
 
 ## HomePage
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/bb3ad9ed-3844-471d-9bba-bfbbcb9e61dd)
+![image](https://github.com/user-attachments/assets/89efaab5-9292-44d7-9418-bc9a46defd0b)
+
 
 ## Searching
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/984a947d-0fad-4e96-bdfb-b657685e5386)
+![image](https://github.com/user-attachments/assets/42f92c0b-ac69-48a3-bee9-80d81c0b590a)
 
 1. Tap on the 'magnifying glass'-icon in the navigation bar to be directed to the search page.
 2. Tap on the search bar and type in any game name that you would like to see. 
