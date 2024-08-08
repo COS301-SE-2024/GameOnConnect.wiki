@@ -9,7 +9,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 5. [Searching](#searching)
 6. [Profile](#profile) 
 7. [Settings](#settings)
-8. [Help & Support](#Help-&-Support)
+8. [Help & Support](#help-&-support)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
