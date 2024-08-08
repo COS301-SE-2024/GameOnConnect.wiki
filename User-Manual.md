@@ -9,7 +9,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 5. [Searching](#searching)
 6. [Profile](#profile) 
 7. [Settings](#settings)
-8. [Getting Started](#getting-started)
+8. [Help & Support](#Help-&-Support)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
@@ -30,7 +30,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 1. Tap on 'Login' to be directed to the login page.
 
 ## Login
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/39132e5d-fd91-4cca-9aba-ca8965aabd2e)
+![image](https://github.com/user-attachments/assets/51e19001-1ed2-4f20-8143-ea42605a2535)
 
 ### Manual Login
 1. Enter the email address you used when creating your GameOnConnect account.
@@ -46,33 +46,33 @@ Welcome to the USER MANUAL for GameOnConnect:
 ### Don't have an account? 
 1. Tap on 'Sign Up' to be directed to the sign up page.
 
-## HomePage
+## FeedPage
 ![image](https://github.com/user-attachments/assets/89efaab5-9292-44d7-9418-bc9a46defd0b)
 
 
 ## Searching
-![image](https://github.com/user-attachments/assets/42f92c0b-ac69-48a3-bee9-80d81c0b590a)
+![image](https://github.com/user-attachments/assets/ab5fd38d-17d9-4c03-a44a-e5bec19163b5)
 
 1. Tap on the 'magnifying glass'-icon in the navigation bar to be directed to the search page.
 2. Tap on the search bar and type in any game name that you would like to see. 
 3. Tap on the 'checkmark' after typing in order so send the search request. 
 
 ## Profile
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/5eb2f98b-f89c-4c53-b2be-0387cf64bed2)
+![image](https://github.com/user-attachments/assets/9ce4c949-fda6-40a6-839b-c4aca447ca16)
 
 1. Tap on the 'person'-icon in the navigation bar to be directed to the profile page.
 2. Tap on the 'gear'-icon to access the settings. 
 
 ## Settings
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/5d3582ed-ca15-4485-8b82-507b903ffa48)
+![image](https://github.com/user-attachments/assets/b197a2ea-cdaf-4658-ab36-27f6a172d8cf)
 
 1. Tap on 'Edit Profile' to edit your profile. See [Profile](#profile) to get to settings.
 2. Tap on 'Customize Profile' to customize your profile.
 3. Tap on 'Help Centre' to visit the help centre. 
 4. Tap on 'Logout' to be logged out of GameOnConnect.
 
-## Getting Started
-![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/0f8cb455-a26e-4372-8b41-909cf7912141)
+## Help & Support
+![image](https://github.com/user-attachments/assets/46d9c218-dccf-4ed7-9f03-1cadc3f4b537)
 
 1. Tap on the 'down arrows' to view helping information. See [Settings](#settings) to get to the help centre.
 
