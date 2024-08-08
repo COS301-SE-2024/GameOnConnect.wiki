@@ -10,6 +10,9 @@ Welcome to the USER MANUAL for GameOnConnect:
 6. [Profile](#profile) 
 7. [Settings](#settings)
 8. [Help & Support](#help-&-support)
+9. [Customize Profile](#customize-profile)
+10. [Edit Profile](#edit-profile)
+11. [Create Events](#create-events)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
@@ -76,3 +79,36 @@ Welcome to the USER MANUAL for GameOnConnect:
 
 1. Tap on the 'down arrows' to view helping information. See [Settings](#settings) to get to the help centre.
 
+## Customize Profile
+![image](https://github.com/user-attachments/assets/0c8b47b2-952a-4bbb-8871-f435b9cc7648)
+
+1. Tap on the top most 'camera-icon' to change your banner picture.
+2. Tap on the rounded profile picture to change your profile picture.
+3. Tap on the 'plus' icon to add genres of games, age ratings, or social interests.
+4. Tap on the different game controller icons to change your theme colour. 
+5. Tap on the switch to toggle between light and dark mode. 
+6. Scroll down and tap on save changes to save your changes to the page. 
+
+## Edit Profile
+![image](https://github.com/user-attachments/assets/3dc27d55-02f8-446e-8ec8-a61e0987f67a)
+
+1. Tap on the currently set username to change your username within the app.
+2. Tap on the currently set first name to change your first name within the app.
+3. Tap on the currently set surname to change your surname within the app.
+4. Tap on the currently set bio to change your bio within the app.
+5. Tap on the currently set birthday to adjust your birthday to the correct date. 
+6. Tap on the switch to toggle between making your account private or public. 
+7. Tap on save changes to save your changes to the page. 
+
+## Create Events
+![image](https://github.com/user-attachments/assets/14314c55-00aa-4741-ace6-60bbcc8ee85b)
+*Note that the required fields are marked the a '*' character.
+
+1. Tap on the camera icon to change the event picture. 
+2. Tap on the event name text box to enter a name for the event. 
+3. Tap on the description box to add a description for the event.
+4. Tap on the gaming session or the tournament buttons to toggle between the types of events.
+5. Tap on the start and end fields to choose a starting and ending time for the event.
+6. Tap on the toggle to choose between a public and private event. 
+7. Tap on invite connections to invite connections to the event. 
+8. Tap on 'Create event' button to create the event. 
