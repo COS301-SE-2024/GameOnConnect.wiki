@@ -5,7 +5,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 1. [Sign Up](#sign-up)
 2. [Login](#login)
 3. [Logout](#settings)
-4. [Homepage](#homepage)
+4. [Feed](#feed)
 5. [Searching](#searching)
 6. [Profile](#profile) 
 7. [Settings](#settings)
@@ -54,9 +54,13 @@ Welcome to the USER MANUAL for GameOnConnect:
 ### Don't have an account? 
 1. Tap on 'Sign Up' to be directed to the sign up page.
 
-## FeedPage
-![image](https://github.com/user-attachments/assets/89efaab5-9292-44d7-9418-bc9a46defd0b)
+## Feed
+![image](https://github.com/user-attachments/assets/49093f81-96b9-45f8-994a-2c11f9227e3e)
 
+1. Tap on 'Start playing' to indicate that you have started playing a game.
+2. View the friends that are currently online.
+3. Find your event invites. 
+4. Tap on a n event to accept, decline or stay notified of the event. 
 
 ## Searching
 ![image](https://github.com/user-attachments/assets/ab5fd38d-17d9-4c03-a44a-e5bec19163b5)
