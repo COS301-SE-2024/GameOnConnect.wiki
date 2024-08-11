@@ -14,6 +14,9 @@ Welcome to the USER MANUAL for GameOnConnect:
 10. [Edit Profile](#edit-profile)
 11. [Create Events](#create-events)
 12. [View Events](#view-events)
+13. [Connections](#connections)
+14. [Messaging](#messaging)
+15. [Chats](#chats)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
@@ -60,6 +63,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 1. Tap on the 'magnifying glass'-icon in the navigation bar to be directed to the search page.
 2. Tap on the search bar and type in any game name that you would like to see. 
 3. Tap on the 'checkmark' after typing in order so send the search request. 
+4. Tap on the 'Connections' tab to view possible and existing connections or to find new connections. 
 
 ## Profile
 ![image](https://github.com/user-attachments/assets/9ce4c949-fda6-40a6-839b-c4aca447ca16)
@@ -123,3 +127,23 @@ Welcome to the USER MANUAL for GameOnConnect:
 4. Tap on 'Subscribed' to see the events that you have subscribed to.
 5. Tap on 'My Events' to see all of the events you are taking part in. 
 6. Tap on 'All' to view all public events. 
+
+## Connections
+![image](https://github.com/user-attachments/assets/be0e5e99-dd03-43fe-9b95-bc08b00ede9b)
+
+1. Navigate to the profile page and tap on the connections box to view your existing connections. 
+2. Tap on the three dots to disconnect or message a connection. 
+3. Tap on 'requests' to accept or decline connections. 
+
+## Messaging 
+![image](https://github.com/user-attachments/assets/fc389de9-4cd7-470c-9167-fcd2402c5da7)
+
+1. Tap on the 'message' icon in the Feed page to navigate to messaging.
+2. Tap on a usertile to message a specific connection. 
+
+## Chats
+![image](https://github.com/user-attachments/assets/afd763ad-b918-4851-af6c-933fa1a9598e)
+
+1. To send a message tap on the bottom textbox.
+2. Type a message in the textbox.
+3. Tap on the 'green paper plane' icon to send the message to the other user. 
