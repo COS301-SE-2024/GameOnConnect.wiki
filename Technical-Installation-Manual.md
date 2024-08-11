@@ -5,7 +5,7 @@ GameOnConnect is built in flutter, and for back-end we have used Firebase. All o
 GameOnConnect was developed for android devices, as such you will need an android device to use GameOnConnect. No other hardware or software is necessary, as all the packages are built into GameOnConnect.
 
 ### Installation:
-To install GameOnConnect on your android phone, download the apk file using this link: https://drive.google.com/file/d/1n565T7coNheXOIEkItAK8_OPgu42EdEb/view?usp=sharing // we need to update this link soon
+To install GameOnConnect on your android phone, download the apk file using this link: [GameOnConnect](https://drive.google.com/file/d/14jSCLme8FdeSnxS3k0qhfB0Ps1_ezxHD/view?usp=sharing). <br/>
 You will have to enable some settings to allow your phone to install GameOnConnect. 
 
 ### Deployment/Running:
