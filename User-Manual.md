@@ -114,7 +114,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 
 ## Create Events
 ![image](https://github.com/user-attachments/assets/14314c55-00aa-4741-ace6-60bbcc8ee85b)
-*Note that the required fields are marked the a '*' character.
+Note that the required fields are marked the a "*" character.
 
 1. Tap on the camera icon to change the event picture. 
 2. Tap on the event name text box to enter a name for the event. 
