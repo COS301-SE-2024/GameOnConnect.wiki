@@ -13,6 +13,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 9. [Customize Profile](#customize-profile)
 10. [Edit Profile](#edit-profile)
 11. [Create Events](#create-events)
+12. [View Events](#view-events)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
@@ -90,7 +91,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 6. Scroll down and tap on save changes to save your changes to the page. 
 
 ## Edit Profile
-![image](https://github.com/user-attachments/assets/3dc27d55-02f8-446e-8ec8-a61e0987f67a)
+![image](https://github.com/user-attachments/assets/762b36a3-308d-4d50-9a92-b2bec0620ebf)
 
 1. Tap on the currently set username to change your username within the app.
 2. Tap on the currently set first name to change your first name within the app.
@@ -112,3 +113,13 @@ Welcome to the USER MANUAL for GameOnConnect:
 6. Tap on the toggle to choose between a public and private event. 
 7. Tap on invite connections to invite connections to the event. 
 8. Tap on 'Create event' button to create the event. 
+
+## View Events
+![image](https://github.com/user-attachments/assets/88682495-07b7-4732-965d-e7250d268373)
+
+1. Scroll in the top carousel between events that you joined.
+2. Tap on an event to view the details for a specific event
+3. If you are the owner of the event you can edit the event.
+4. Tap on 'Subscribed' to see the events that you have subscribed to.
+5. Tap on 'My Events' to see all of the events you are taking part in. 
+6. Tap on 'All' to view all public events. 
