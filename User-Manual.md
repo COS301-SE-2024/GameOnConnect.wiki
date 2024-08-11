@@ -17,6 +17,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 13. [Connections](#connections)
 14. [Messaging](#messaging)
 15. [Chats](#chats)
+16. [Stats](#stats)
 
 ## Sign Up
 ![image](https://github.com/COS301-SE-2024/GameOnConnect/assets/105210148/1d45f91c-f8fe-4d7b-b857-1ccb9a124a90)
@@ -149,3 +150,12 @@ Welcome to the USER MANUAL for GameOnConnect:
 3. Tap on the 'green paper plane' icon to send the message to the other user. 
 
 ![image](https://github.com/user-attachments/assets/b7f585f3-85ba-4e08-a4c2-ab33e484b8ce)
+
+## Stats
+![image](https://github.com/user-attachments/assets/430f6edb-6b00-4240-84f5-7a3df9439694)
+
+1. Tap on the 'View Stats' to view your gaming stats.
+2. Tap on the mood pie chart to view your various moods while playing games. 
+3. Scroll down to view your most played genres.
+4. Find your leaderboard placements at the bottom of the page.
+5. Tap on the the leaderboard placement to find the tournament that you placed in. 
