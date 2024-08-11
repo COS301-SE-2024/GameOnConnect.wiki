@@ -1,1 +1,0 @@
-This is where the link to our app will be
