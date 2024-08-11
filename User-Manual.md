@@ -66,7 +66,7 @@ Welcome to the USER MANUAL for GameOnConnect:
 4. Tap on the 'Connections' tab to view possible and existing connections or to find new connections. 
 
 ## Profile
-![image](https://github.com/user-attachments/assets/9ce4c949-fda6-40a6-839b-c4aca447ca16)
+![image](https://github.com/user-attachments/assets/7bcf4f00-c25b-4712-b90d-50d4d5b37504)
 
 1. Tap on the 'person'-icon in the navigation bar to be directed to the profile page.
 2. Tap on the 'gear'-icon to access the settings. 
