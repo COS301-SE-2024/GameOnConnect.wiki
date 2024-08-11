@@ -70,6 +70,8 @@ Welcome to the USER MANUAL for GameOnConnect:
 3. Tap on the 'checkmark' after typing in order so send the search request. 
 4. Tap on the 'Connections' tab to view possible and existing connections or to find new connections. 
 
+![image](https://github.com/user-attachments/assets/e318c9da-ac7c-47a7-b0fd-a5da8982dbf7)
+
 ## Profile
 ![image](https://github.com/user-attachments/assets/7bcf4f00-c25b-4712-b90d-50d4d5b37504)
 
