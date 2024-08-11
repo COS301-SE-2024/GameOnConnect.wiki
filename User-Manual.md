@@ -147,3 +147,5 @@ Welcome to the USER MANUAL for GameOnConnect:
 1. To send a message tap on the bottom textbox.
 2. Type a message in the textbox.
 3. Tap on the 'green paper plane' icon to send the message to the other user. 
+
+![image](https://github.com/user-attachments/assets/b7f585f3-85ba-4e08-a4c2-ab33e484b8ce)
