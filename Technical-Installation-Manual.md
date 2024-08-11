@@ -1,13 +1,17 @@
 ### Introduction:
-GameOnConnect is built in flutter, and for back-end we have used Firebase. All our users' data and images are stored in Firebase and pulled into GameOnConnect when needed. 
+Welcome to GameOnConnect, a social media platform for gamers, designed exclusively for Android devices. Built using Flutter with Firebase as the backend, GameOnConnect efficiently handles user data and images, ensuring a seamless gaming experience. All user data is securely stored in Firebase and is retrieved as needed to enhance performance and scalability. 
 
 ### Prerequisites:
-GameOnConnect was developed for android devices, as such you will need an android device to use GameOnConnect. No other hardware or software is necessary, as all the packages are built into GameOnConnect.
+* Android Device: GameOnConnect is specifically developed for Android, so an Android device is required to use the app.
+* No Additional Hardware/Software: The app includes all necessary packages, so no additional hardware or software is needed.
 
 ### Installation:
-To install GameOnConnect on your android phone, download the apk file using this link: [GameOnConnect](https://drive.google.com/file/d/14jSCLme8FdeSnxS3k0qhfB0Ps1_ezxHD/view?usp=sharing). <br/>
-You will have to enable some settings to allow your phone to install GameOnConnect. 
+1. Download the APK: To install GameOnConnect, download the APK file using the following link: [GameOnConnect](https://drive.google.com/file/d/14jSCLme8FdeSnxS3k0qhfB0Ps1_ezxHD/view?usp=sharing). <br/>
+2. Enable Installations from Unknown Sources:
+> * Go to Settings > Security.
+> * Enable Install unknown apps or Unknown sources (This setting may vary depending on your Android version).
+3. Install the APK: Open the downloaded APK file and follow the on-screen prompts to install GameOnConnect on your device.
 
 ### Deployment/Running:
-To execute GameOnConnect, simply open the app on your phone and you will be able to use it! 
-Here is a link to our user manual to get you started: https://github.com/COS301-SE-2024/GameOnConnect/wiki/User-Manual
+* Launch GameOnConnect: Once installed, simply open the GameOnConnect app on your Android device.
+* User Manual: For guidance on how to get started and explore the features of GameOnConnect, refer to our detailed User Manual: https://github.com/COS301-SE-2024/GameOnConnect/wiki/User-Manual
