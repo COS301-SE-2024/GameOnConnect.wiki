@@ -1,6 +1,5 @@
 #  Architecture
- ## 1 Non-functional Requirements
-## 2. Architecture Design Strategy
+## 1. Architecture Design Strategy
 For our social gaming platform, “GameOnConnect,” We chose the decomposition strategy. This approach involves breaking down the system into smaller, manageable subsystems and components. Here’s why it aligns well with GameOnConnect:
 
  1. Modularity and Maintainability:
@@ -17,8 +16,8 @@ For our social gaming platform, “GameOnConnect,” We chose the decomposition 
 
 In summary, the decomposition strategy provides flexibility, scalability, and maintainability which are essential qualities for a dynamic platform like GameOnConnect.
 
- ## 3 Quality requirements
- ### 3.1 Performance
+ ## 2 Quality requirements
+ ### 2.1 Performance
  **Specification:**
 
 Performance of the system is critical for providing a smooth experience. Users expect minimal loading times and minimal lag to ensure that they can quickly access their profiles, find friends, and jump into gaming sessions without delay. For a social gaming platform like GameOnConnect, where real-time interactions are essential, optimized performance enhances user engagement and satisfaction.
@@ -35,7 +34,7 @@ Performance of the system is critical for providing a smooth experience. Users e
   * Use performance monitoring tools like Firebase Performance Monitoring to identify and address bottlenecks
 
 
- ### 3.2 Compatibility
+ ### 2.2 Compatibility
  **Specification:**
 Compatibility ensures that the Android app can reach a wide audience and provide a consistent experience across different devices and screen sizes. Compatibility issues can lead to user frustration and hinder adoption rates.
 
@@ -48,7 +47,7 @@ Compatibility ensures that the Android app can reach a wide audience and provide
 * Use responsive design principles and Flutter’s layout capabilities to adapt to different screen sizes.
 
 
-### 3.3 Usability
+### 2.3 Usability
  **Specification:**
 Usability directly impacts user satisfaction and adoption rates. A user-friendly interface and intuitive design make it easier for users to navigate the platform, connect with friends, and discover new gaming content. This ensures we cater to both experienced and novice gamers.
 
@@ -64,7 +63,7 @@ Usability directly impacts user satisfaction and adoption rates. A user-friendly
 * Implement filtering and sorting for easier searching.
 
 
-### 3.4 Interoperability
+### 2.4 Interoperability
  **Specification:**
 Interoperability enables seamless integration with external APIs and services, expanding the platform’s functionality and content offerings. Integration with APIs like the RAWG Video Games Database API enhances the gaming experience for users by providing access to a diverse range of games. Adherence to API documentation and robust error handling ensures reliable communication with external services, enriching the user experience and driving engagement.
 
@@ -78,7 +77,7 @@ Interoperability enables seamless integration with external APIs and services, e
 * Implement robust error handling and retry mechanisms for API calls to preventing system crashes.
 
 
-### 3.5 Scalability
+### 2.5 Scalability
  **Specification:**
 Scalability of the system ensures that the platform can accommodate a growing user base and increasing demands without sacrificing performance or user experience. As the popularity of GameOnConnect grows, the system must scale seamlessly to support additional users and gaming sessions. This involves designing a scalable architecture, efficient database management, and optimizing server resources.
 
@@ -92,7 +91,7 @@ Scalability of the system ensures that the platform can accommodate a growing us
 * Use Firestore for efficient real-time data synchronization and queries.
 
 
-##  4 Architectural Patterns
+##  3 Architectural Patterns
 To meet the quality requirements and ensure a robust, scalable, and maintainable system, we have chosen the following architectural patterns: Model-View-Controller (MVC) and Service-Oriented Architecture (SOA). This document details each pattern, the rationale for its selection, and its alignment with the GameOnConnect requirements.
 
 ### Model-View-Controller (MVC) 
@@ -115,10 +114,10 @@ SOA involves creating services that can be reused and combined to build the appl
 
 These architectural patterns collectively ensure that GameOnConnect is user-friendly, performant, compatible, scalable, and capable of integrating with external services seamlessly.
 
-## 5 Architecture diagram 
+## 4 Architecture diagram 
 ![SOA drawio (2)](https://github.com/COS301-SE-2024/GameOnConnect/assets/162160922/3036eef6-fd94-4bac-b2d0-828277d246d1)
 
-##  6  Constraints
+##  5  Constraints
 
 ### Platform Constraint:
 * The system should be accessible via an Android app. 
@@ -130,7 +129,7 @@ These architectural patterns collectively ensure that GameOnConnect is user-frie
 ### Integration Constraint:
 * Integrating with external APIs (such as the RAWG Video Games Database API) introduces constraints related to data formats, endpoints, and rate limits.
 
-##  7 Design Pattern
+##  6 Design Pattern
 
 ### Singleton
 The Singleton pattern ensures that a class has only one instance and provides a global point of access to it. In GameOnConnect the Singleton pattern is used to ensure that only one instance of the Firebase authentication service exists throughout the application. This guarantees that the authentication state is consistent and accessible from anywhere in the app.
