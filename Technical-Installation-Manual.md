@@ -1,4 +1,4 @@
-# Install as User:
+# Install as User
 ## Introduction:
 Welcome to GameOnConnect, a social media platform for gamers, designed exclusively for Android devices. Built using Flutter with Firebase as the backend, GameOnConnect efficiently handles user data and images, ensuring a seamless gaming experience. All user data is securely stored in Firebase and is retrieved as needed to enhance performance and scalability. 
 
@@ -17,7 +17,7 @@ Welcome to GameOnConnect, a social media platform for gamers, designed exclusive
 * Launch GameOnConnect: Once installed, simply open the GameOnConnect app on your Android device.
 * User Manual: For guidance on how to get started and explore the features of GameOnConnect, refer to our detailed User Manual: https://github.com/COS301-SE-2024/GameOnConnect/wiki/User-Manual
 
-# Install as Developer:
+# Install as Developer
 ## Introduction:
 Welcome to the GameOnConnect development setup guide. This manual will walk you through the steps required to set up your development environment using Visual Studio Code (VS Code), clone the repository, and run the project in your browser. GameOnConnect is built using Flutter for the front-end and Firebase for the back-end, so having the correct software and tools installed is essential.
 
