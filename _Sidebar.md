@@ -11,3 +11,4 @@
 * [Contribution List](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Contribution-to-Documentation)
 * [Appendix](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Appendix)
 * [Installation Manual](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Technical-Installation-Manual)
+* [Deployment Diagram](https://github.com/COS301-SE-2024/GameOnConnect/wiki/Deployment-Diagram)
