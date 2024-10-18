@@ -7,7 +7,7 @@ Welcome to GameOnConnect, a social media platform for gamers, designed exclusive
 * No Additional Hardware/Software: The app includes all necessary packages, so no additional hardware or software is needed.
 
 ## Installation:
-1. Download the APK: To install GameOnConnect, download the APK file using the following link: [GameOnConnect](https://drive.google.com/file/d/14jSCLme8FdeSnxS3k0qhfB0Ps1_ezxHD/view?usp=sharing). <br/>
+1. Download the APK: To install GameOnConnect, download the APK file using the following link: [GameOnConnect](https://github.com/COS301-SE-2024/GameOnConnect/releases) and download the top apk file. <br/>
 2. Enable Installations from Unknown Sources:
 > * Go to Settings > Security.
 > * Enable Install unknown apps or Unknown sources (This setting may vary depending on your Android version).
