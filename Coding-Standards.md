@@ -102,71 +102,45 @@ Use const constructors where possible to optimize performance.
     }
 
 ### 4.5 File Structure
-    GameOnConnect/
-│   ├── .env
-│   ├── .firebaserc
-│   ├── .flutter-plugins
-│   ├── .flutter-plugins-dependencies
-│   ├── .gitignore
-│   ├── .metadata
-│   ├── analysis_options.yaml
-│   ├── firebase.json
-│   ├── pubspec.lock
-│   ├── pubspec.yaml
-│   ├── README.md
-│   ├── .dart_tool/
-│   ├── .git/
-│   ├── .github/
-│   ├── .idea/
-│   │   ├── libraries/
-│   ├── .vscode/
-│   ├── android/
-│   ├── assets/
-│   ├── build/
-│   ├── coverage/
-│   ├── integration_test/
-│   ├── ios/
-│   ├── lib/
-│   │   ├── firebase_options.dart
-│   │   ├── globals.dart
-│   │   ├── main.dart
-│   │   ├── cache_managers/
-│   │   │   ├── filtering_cache_manager.dart
-│   │   │   ├── game_cache_manager.dart
-│   │   ├── controller/
-│   │   ├── GameyCon/
-│   │   ├── model/
-│   │   │   ├── connection_M/
-│   │   │   ├── events_M/
-│   │   │   ├── game_library_M/
-│   │   │   ├── help_M/
-│   │   │   ├── messages_M/
-│   │   │   ├── profile_M/
-│   │   │   ├── space_shooter_game_M/
-│   │   │   ├── Stats_M/
-│   │   ├── services/
-│   │   │   ├── authentication_S/
-│   │   │   ├── badges_S/
-│   │   │   ├── connection_S/
-│   │   │   ├── events_S/
-│   │   │   ├── feed_S/
-│   │   │   ├── games_page_S/
-│   │   │   ├── game_library_S/
-│   │   │   ├── messaging_S/
-│   │   │   ├── profile_S/
-│   │   │   ├── settings/
-│   │   │   ├── stats_S/
-│   │   ├── view/
-│   │   │   ├── components/
-│   │   │   ├── pages/
-│   │   │   ├── theme/
-│   ├── linux/
-│   ├── macos/
-│   ├── test/
-│   ├── test_driver/
-│   ├── tiles/
-│   ├── web/
-│   ├── windows/
+.dart_tool/
+    .github/
+    android/
+    assets/
+    build/
+    ios/
+    lib/
+    ├── components/
+    ├── models/
+    ├── pages/
+    |   ├── customize_page.dart
+    |   ├── customize_profile_page.dart
+    |   ├── game_library_page.dart
+    │   ├── home_page.dart
+    │   ├── login_page.dart
+    │   ├── profile_page.dart
+    |   └── sign_up.dart
+    ├── services/
+    │   └── auth_service.dart
+    ├── theme/
+    │   ├── theme_provider.dart
+    │   └── themes.dart
+    ├── main.dart
+    └── firebase_options.dart
+    linux/
+    macos/
+    test/
+    web/
+    windows/
+    .env
+    .flutter-pluggins
+    .flutter-pluggins-dependencies
+    .gitignore
+    .metadata
+    analysis_options.yaml
+    firebase.json
+    pubspec.lock
+    pubspec.yaml
+    README.md
 
 
 ## 5. Commenting and Documentation
