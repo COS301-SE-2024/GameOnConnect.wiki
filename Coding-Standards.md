@@ -102,6 +102,7 @@ Use const constructors where possible to optimize performance.
     }
 
 ### 4.5 File Structure
+
 .dart_tool/
 .github/
 android/
